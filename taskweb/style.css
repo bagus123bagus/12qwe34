@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f0f2f5;
+    color: #333;
+    transition: all 0.3s;
+}
+
+body.dark {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.theme-btn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.theme-btn:hover {
+    background: #357ae8;
+}
+
+h1 {
+    margin: 50px 0 30px;
+    text-align: center;
+    color: #4a90e2;
+}
+
+.form-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+body.dark .form-container {
+    background: #2d2d2d;
+}
+
+#taskInput, #dateInput {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+body.dark #taskInput, 
+body.dark #dateInput {
+    background: #3d3d3d;
+    border-color: #555;
+    color: white;
+}
+
+#addBtn {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#addBtn:hover {
+    background: #357ae8;
+}
+
+.tasks-container h2 {
+    margin: 20px 0 10px;
+    color: #4a90e2;
+}
+
+.tasks-list {
+    min-height: 100px;
+    border: 2px dashed #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+body.dark .tasks-list {
+    border-color: #555;
+}
+
+.task-item {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #4a90e2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+body.dark .task-item {
+    background: #2d2d2d;
+}
+
+.task-item.history {
+    border-left-color: #ff6b6b;
+    opacity: 0.8;
+}
+
+.task-title {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.task-date {
+    color: #666;
+    font-size: 14px;
+}
+
+body.dark .task-date {
+    color: #aaa;
+}
+
+.empty-message {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 20px;
+}
